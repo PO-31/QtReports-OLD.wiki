@@ -2,7 +2,7 @@
 * [CDATA](https://github.com/PO-31/QtReports/wiki/CDATA-tag)
 * [Detail](https://github.com/PO-31/QtReports/wiki/Detail-tag)
 * [field](https://github.com/PO-31/QtReports/wiki/field-tag)
-* [Graphic Elements](https://github.com/PO-31/QtReports/wiki/GRAPHIC-ELEMENTS-tag)
+* [Graphic Elements](https://github.com/PO-31/QtReports/wiki/Graphic-Elements-tag)
 * [group](https://github.com/PO-31/QtReports/wiki/group-tag)
 * [image](https://github.com/PO-31/QtReports/wiki/image-tag)
 * [Parameter](https://github.com/PO-31/QtReports/wiki/Parameter-tag)
