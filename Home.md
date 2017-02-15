@@ -12,6 +12,7 @@
 
 Цели:
 * Ведение Wiki на github.com
+* Перенос и дополнение информации из предыдущей версии проекта
 
 ## Третья бригада
 Тестировщики проекта: [Бушина Виктория](https://github.com/VikkiV), [Филиппов Алексей](https://github.com/iceunity), [Москалева Валерия](https://github.com/ITreffI).
@@ -21,4 +22,4 @@
 
 ## Собрания команды
 * [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (14 февраля 2017)
-* Второе собрание (15 февраля 2017)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) (15 февраля 2017)
