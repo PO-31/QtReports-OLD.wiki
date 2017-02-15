@@ -1,10 +1,10 @@
 Report (парный)
 
-<report></report> - корневой элемент отчета. Имеет обязательный атрибут - name (название отчета).
+`<report></report>` - корневой элемент отчета. Имеет обязательный атрибут - name (название отчета).
 
-Необязательные атрибуты:
+Необязательные атрибуты: 
+* - pageWidth `(default 595)` 
+* - pageHeight `(default 842)` 
+* - orientation `(Portrait|Landscape)`
 
-- pageWidth (default 595)
-- pageHeight (default 842)
-- orientation (Portrait|Landscape)
-Дочерние элементы: <style>, <title>, <detail>.
+Дочерние элементы:  `<style>, <title>, <detail>`.
