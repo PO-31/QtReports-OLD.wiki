@@ -9,6 +9,6 @@
   * Первая бригада:
 Сборка [qtreportsviewer](https://github.com/PO-31/QtReports/tree/master/qtreportsviewer) совместно с третьей бригадой, просмотр зависимостей, очистка репозитория от излишков.
   * Вторая бригада:
-Запись результатов собрания, перенос документов, описания тегов (с добавлением ссылок на дочерние теги) и атрибутов изображения в проект.
+Запись результатов собрания, перенос документов и описания тегов (с добавлением ссылок на дочерние теги) в проект.
   * Третья бригада:
 Проверка папок [tests](https://github.com/PO-31/QtReports/tree/master/tests/qtreportslib_tests), [examples](https://github.com/PO-31/QtReports/tree/master/examples), сборка [qtreportsviewer](https://github.com/PO-31/QtReports/tree/master/qtreportsviewer) совместно с первой бригадой.
