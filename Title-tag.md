@@ -2,7 +2,7 @@ Title (парный)
 `<title>` - Название отчета - отображается один раз в начале отчета.
 
 Дочерние элементы:
-`<band>`
+<[band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
 
 Пример:
 
