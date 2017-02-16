@@ -1,18 +1,12 @@
 StaticText (парный)
 
-`<staticText>` - постоянный тест, который не зависит от каких-либо источников данных.
+`<staticText>` - постоянный текст, который не зависит от каких-либо источников данных.
 
 Дочерние элементы:
 
-* `<reportElement/>`
-* `<textElement/>`
-* `<text></text>`
-
-Атрибуты `<textElement>` 
-
-- `textAlignment` - выравнивание текста `(Left|Center|Right|Justified)` - необязателен
-
-- `textVAlignment` - вертикальное выравнивание текста `(Top|Middle|Bottom)` - необязателен
+* <[reportElement/](https://github.com/PO-31/QtReports/wiki/ReportElement-tag)>
+* <[textElement/](https://github.com/PO-31/QtReports/wiki/textElement-tag)>
+* <[text](https://github.com/PO-31/QtReports/wiki/text-tag)><[/text](https://github.com/PO-31/QtReports/wiki/text-tag)>
 
 Пример использования:
 
