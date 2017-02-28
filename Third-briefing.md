@@ -11,4 +11,4 @@
   * Вторая бригада:
 Запись результатов собрания, изменение ссылок в [readme.md](https://github.com/PO-31/QtReports/blob/master/README.md).
   * Третья бригада:
-Проверка и исправление [файла](https://github.com/PO-31/QtReports/blob/master/.travis/linux/before_install.sh), проверка ссылок в [файле](https://github.com/PO-31/QtReports/blob/master/.travis.yml), выгрузка Qt тестов.
+Проверка и исправление [скрипта инсталяции](https://github.com/PO-31/QtReports/blob/master/.travis/linux/before_install.sh), проверка ссылок в файле управления сборкой [travis.yml](https://github.com/PO-31/QtReports/blob/master/.travis.yml), выгрузка Qt тестов.
