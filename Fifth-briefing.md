@@ -18,4 +18,4 @@
 
    * Третья бригада
        1. Провести тесты на группировку при помощи тегов.
-       2. 
+       2. Проверка блока с нерабочей ссылкой (в случае ее бесполезности - удаление) в файле управления сборкой    [travis.yml](https://github.com/PO-31/QtReports/blob/master/.travis.yml) и папке [travis](https://github.com/PO-31/QtReports/tree/master/.travis).
