@@ -25,7 +25,7 @@
 * [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) (15 февраля 2017)
 * [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) (22 февраля 2017)
 * [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) (28 февраля 2017)
-
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Fifth-briefing)
 ***
 
 ## Описание функций и тегов.
@@ -36,6 +36,6 @@
 * [Методы(Перенос в Функции)]()
 
 ## Информация
-* [Используемые инструменты]()
+* [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/Instruments)
 * [Code Style]()
 * [Документы](https://github.com/PO-31/QtReports/tree/master/doc)
