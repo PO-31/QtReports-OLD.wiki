@@ -8,7 +8,7 @@
 * 
 
 ## Вторая бригада
-Разработчики документации к проекту: [Назаренко Светлана](https://github.com/svetlana20161995), [Добровинская Маргарита](https://github.com/QMargo), Бочаров Антон, Коробий Александр.
+Разработчики документации к проекту: [Назаренко Светлана](https://github.com/svetlana20161995), [Добровинская Маргарита](https://github.com/QMargo), [Бочаров Антон](https://github.com/Nexus0o), [Коробий Александр](https://github.com/Zilibobish).
 
 Цели:
 * Ведение Wiki на github.com
