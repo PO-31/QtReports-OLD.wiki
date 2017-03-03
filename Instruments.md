@@ -1,6 +1,6 @@
 # Инструменты
 
-## Для документирования исходных кодов проекта используется система [doxygen]()
+## Для документирования исходных кодов проекта используется система Doxygen
 
 Doxygen — это кроссплатформенная система документирования исходных текстов, которая поддерживает большое количество языков программирования.
 
@@ -23,6 +23,8 @@ Doxygen - гибкая система с большим количеством �
 
 `*/`
 
+[Установка и настройка Doxygen](https://github.com/PO-31/QtReports/wiki/Installation-and-Configuration-Doxygen)
+
 ## Для автоматического тестирования, сборок проекта используется [Travic CI](https://travis-ci.org/PO-31/QtReports)
 
 Travis CI — распределённый веб-сервис для сборки и тестирования программного обеспечения.
@@ -30,6 +32,8 @@ Travis CI — распределённый веб-сервис для сборк
 Веб-сервис поддерживает сборку проектов на множестве языков, включая C, C++, D, JavaScript, Java, PHP, Python и Ruby. Разные проекты с открытым исходным кодом используют Travis CI для непрерывной интеграции кода.
 
 Сценарий сборки смотри в файле "travis.yml".
+
+[Установка и настройка Travis CI](https://github.com/PO-31/QtReports/wiki/Installation-and-Configuration-Travis-CI)
 
 
 ## Для оценки покрытия кода используется [Coveralls](https://coveralls.io/github/PO-31/QtReports?branch=master)
@@ -39,3 +43,5 @@ Coveralls это веб-сервис, помогающий отслеживат�
 Проверят покрытия кода написанного на языка: Ruby, Python, PHP, Node.js, C/C++, Scala.
 
 Сборку производит на : Travis CI, Travis Pro, CircleCI, Jenkins, Semaphore, or Codeship.
+
+[Установка и настройка Coveralls](https://github.com/PO-31/QtReports/wiki/Installation-and-Configuration-Coveralls)
