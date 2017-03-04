@@ -6,4 +6,4 @@
 
 
 
-# Сборка по Visual Studio
+# Сборка под Visual Studio
