@@ -40,6 +40,4 @@
 * [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/Instruments)
 * [Code Style]()
 * [Документы](https://github.com/PO-31/QtReports/tree/master/doc)
-* [Установка и настройка Coveralls](https://github.com/PO-31/QtReports/wiki/Installation-and-Configuration-Coveralls)
-* [Установка и настройка Doxygen](https://github.com/PO-31/QtReports/wiki/Installation-and-Configuration-Doxygen)
-* [Установка и настройка Travis CI](https://github.com/PO-31/QtReports/wiki/Installation-and-Configuration-Travis-CI)
+* [Сборка под QT и Visual Studio](https://github.com/PO-31/QtReports/wiki/Assembling-under-the-QT-and-Visual-Studio)
