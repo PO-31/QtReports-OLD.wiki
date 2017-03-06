@@ -19,7 +19,7 @@
   * В списке найденных компонентов выбрать нужный и скачать, установка будет произведена автоматически.
   * Перезапустить MVS 2015 для применения изменений.
 
-![](https://vk.com/im?sel=106051380&z=photo106051380_456239157%2Fmail50750)
+![](https://github.com/PO-31/QtReports/blob/docs/img/img1.png)
 
 Настройка решения QtReports в MVS 2015:
   * Перейти «Файл – Открыть решение или проект…», указать файл QtReports.sln.
@@ -30,4 +30,4 @@
 Сборка решения
    Собирать проекты следует в последовательности: qtreportslib, qtreportslib_tests, qtreportsviewer.
 
-![](https://vk.com/im?sel=106051380&z=photo106051380_456239158%2Fmail50751)
+![](https://github.com/PO-31/QtReports/blob/docs/img/img2.png)
