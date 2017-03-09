@@ -27,7 +27,7 @@
   * ПКМ по решению QtReports в окне «Обозреватель решений», выбрать «Change Solution’s Qt Version» и указать компилятор MSVC 2015 64-bit. Для каждого проекта в окне Qt Project Settings переменная Version должна установиться MSVC 2015 64-bit, если нет, то применить вручную.
   * Установить конфигурацию решения «Release», а платформу «x64».
 
-Сборка решения
-   Собирать проекты следует в последовательности: qtreportslib, qtreportslib_tests, qtreportsviewer.
+Сборка решения:
+Собирать проекты следует в последовательности: qtreportslib, qtreportslib_tests, qtreportsviewer.
 
 ![](https://github.com/PO-31/QtReports/blob/docs/img/img2.png)
