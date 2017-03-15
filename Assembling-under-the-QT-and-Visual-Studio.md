@@ -7,12 +7,12 @@
 
 
 # Сборка под Visual Studio
-Используемые инструменты:
+### Используемые инструменты:
   * Microsoft Visial Studio 2015 (далее MVS 2015)
   * Qt 5.8.0 с компилятором MVSC 2015 64-bit
   * QtPackage или Qt Visual Studio tools для MVS 2015
 
-Установка Qt Package или Qt Visual Studio tools в MVS 2015:
+### Установка Qt Package или Qt Visual Studio tools в MVS 2015:
   * Запустить среду разработки MVS 2015 и проверить подключение к сети Интернет.
   * Перейти «Сервис – Расширения и обновления…»
   * В левой части окна выбрать вкладку «В сети», а в строке поиска (в правом верхнем углу) на брать «QtPackage» или «Qt Visual Studio tools» (см. рисунок 1).
@@ -21,13 +21,13 @@
 
 ![](https://github.com/PO-31/QtReports/blob/docs/img/img1.png)
 
-Настройка решения QtReports в MVS 2015:
+### Настройка решения QtReports в MVS 2015:
   * Перейти «Файл – Открыть решение или проект…», указать файл QtReports.sln.
   * Перейти «QT5 – Qt Options». Добавить путь к компилятору MSVC 2015 64-bit для Qt (см. рисунок 2).
   * ПКМ по решению QtReports в окне «Обозреватель решений», выбрать «Change Solution’s Qt Version» и указать компилятор MSVC 2015 64-bit. Для каждого проекта в окне Qt Project Settings переменная Version должна установиться MSVC 2015 64-bit, если нет, то применить вручную.
   * Установить конфигурацию решения «Release», а платформу «x64».
 
-Сборка решения:
+### Сборка решения:
 Собирать проекты следует в последовательности: qtreportslib, qtreportslib_tests, qtreportsviewer.
 
 ![](https://github.com/PO-31/QtReports/blob/docs/img/img2.png)
