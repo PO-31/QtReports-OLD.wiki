@@ -26,6 +26,8 @@
 * [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) (22 февраля 2017)
 * [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) (28 февраля 2017)
 * [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Fifth-briefing) (1 марта 2017)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Sixth-briefing) (14 марта 2017)
+* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Seventh-briefing) (15 марта 2017)
 
 ***
 
