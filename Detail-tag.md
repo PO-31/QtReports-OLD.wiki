@@ -16,6 +16,6 @@
 
 <[Report](https://github.com/PO-31/QtReports/wiki/Report-tag/_edit)>
 
-### Дочерние элементы:
+### Дочерние элементы
 
 <[band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
