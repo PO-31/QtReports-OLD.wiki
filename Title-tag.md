@@ -4,23 +4,25 @@
 
 ## Пример использования
 
-`<title>`
-       <band height="50">
+<title>
+
+       <band>
 
           <staticText>
-   
-               <reportElement x="100" y="16" width="100" height="20"/>
 
-               <textElement verticalAlignment="Top" textAlignment="Right"/>
+              <reportElement x="100" y="16" width="100" height="20"/>
 
-               <text><![CDATA[Title]]></text>
+              <textElement verticalAlignment="Top" textAlignment="Right"/>
+
+              <text><![CDATA[Title]]></text>
 
           </staticText>
 
        </band>
-`<title>`
 
-## Связанные элементы
+<title>
+
+## Связанные теги
 
 ### Родительский элемент
 
