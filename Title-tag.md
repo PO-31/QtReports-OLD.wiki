@@ -1,10 +1,8 @@
-Title (парный)
-`<title>` - Название отчета - отображается один раз в начале отчета.
+# Title (парный)
 
-Дочерние элементы:
-<[band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
+Тег Title - название отчета, отображается один раз в начале отчета.
 
-Пример:
+## Пример использования
 
 `<title>`
        <band height="50">
@@ -21,3 +19,12 @@ Title (парный)
 
        </band>
 `<title>`
+
+## Связанные элементы
+
+### Родительский элемент
+
+<[Report](https://github.com/PO-31/QtReports/wiki/Report-tag/_edit)>
+
+### Дочерние элементы
+<[band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
