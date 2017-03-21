@@ -8,9 +8,9 @@
 - Name (название отчета).
 
 ### Необязательные атрибуты: 
-- PageWidth `(default 595)` (Ширина отчета)
-- PageHeight `(default 842)` (Высота отчета)
-- Orientation `(Portrait|Landscape)` (Ориентация листа отчета)
+- PageWidth - ширина отчета, по умолчанию `595` 
+- PageHeight - высота отчета, по умолчанию `842`
+- Orientation - ориентация листа отчета, `(Portrait|Landscape)`
 
 ## Пример использования
 
