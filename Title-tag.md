@@ -29,4 +29,4 @@
 <[Report](https://github.com/PO-31/QtReports/wiki/Report-tag)>
 
 ### Дочерние элементы
-<[band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
+<[Band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
