@@ -21,4 +21,4 @@ Name (название отчета).
 `</report>`
 
 ## Дочерние элементы:  
-<[style](https://github.com/PO-31/QtReports/wiki/Style-tag)>, <[title](https://github.com/PO-31/QtReports/wiki/Title-tag)>, <[detail](https://github.com/PO-31/QtReports/wiki/Detail-tag)>.
+<[Style](https://github.com/PO-31/QtReports/wiki/Style-tag)>, <[Title](https://github.com/PO-31/QtReports/wiki/Title-tag)>, <[Detail](https://github.com/PO-31/QtReports/wiki/Detail-tag)>.
