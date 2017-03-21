@@ -5,12 +5,12 @@
 ## Атрибуты
 
 ### Обязательный атрибут 
-Name (название отчета).
+- Name (название отчета).
 
 ### Необязательные атрибуты: 
-* - pageWidth `(default 595)` 
-* - pageHeight `(default 842)` 
-* - orientation `(Portrait|Landscape)`
+- PageWidth `(default 595)` (Ширина отчета)
+- PageHeight `(default 842)` (Высота отчета)
+- Orientation `(Portrait|Landscape)` (Ориентация листа отчета)
 
 ## Пример использования
 
