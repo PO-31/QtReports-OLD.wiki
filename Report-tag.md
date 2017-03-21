@@ -22,5 +22,8 @@
 
 `</report>`
 
-## Дочерние элементы 
+
+## Связанные теги
+
+### Дочерние элементы 
 <[Style](https://github.com/PO-31/QtReports/wiki/Style-tag)>, <[Title](https://github.com/PO-31/QtReports/wiki/Title-tag)>, <[Detail](https://github.com/PO-31/QtReports/wiki/Detail-tag)>.
