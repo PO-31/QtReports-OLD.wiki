@@ -7,8 +7,8 @@
  
 Новые задачи звучат следующим образом: 
 
-    * Первая бригада: 
-       разобраться с группировкой (как работает, может ли быть реализована вложенность).
+   * Первая бригада: 
+       подробнее изучить группировку (как работает, может ли быть реализована вложенность).
 
 
     * Вторая бригада: 
@@ -16,7 +16,6 @@
 
 
     * Третья бригада:
-       Алексей, Лера - тесты на группировку: на простую и на вложенную, посмотреть как оформляется в jasper report на уровне тегов;
-       Вика - дополнить базу sql script и заполнить данными testDB.
 
-[sql script](https://github.com/PO-31/QtReports/blob/master/qtreportslib_tests/sql%20script), [testDB](https://github.com/PO-31/QtReports/blob/master/qtreportslib_tests/DB/testDB.db)
+       1. Алексей, Лера - тесты на группировку: на простую и на вложенную, посмотреть как оформляется в jasper report на уровне тегов;
+       2. Вика - дополнить базу [sql script](https://github.com/PO-31/QtReports/blob/master/qtreportslib_tests/sql%20script) и заполнить данными [testDB](https://github.com/PO-31/QtReports/blob/master/qtreportslib_tests/DB/testDB.db).
