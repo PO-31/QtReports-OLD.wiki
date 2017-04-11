@@ -107,4 +107,6 @@ Travis CI — распределённый веб-сервис для сборк
   * Genhtml - инструмент для создания веб интерфейса на основе результатов работы LCOV.
 
 
+## Для оценки покрытия кода можно использовать Coveralls
+
 [Установка и настройка Coveralls](https://github.com/PO-31/QtReports/wiki/Installation-and-Configuration-Coveralls)
