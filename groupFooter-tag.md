@@ -1,6 +1,6 @@
 # groupFooter
 
-`<groupFooter>` - дочерний тег тега [group](https://github.com/PO-31/QtReports/wiki/group-tag), в котором находятся элементы, отображаемые в начале группы.
+`<groupFooter>` - дочерний тег тега [group](https://github.com/PO-31/QtReports/wiki/group-tag), в котором находятся элементы, отображаемые в конце группы.
 
 Содержимое описывается с помощью тега band.
 
