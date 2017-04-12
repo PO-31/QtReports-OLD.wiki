@@ -33,8 +33,8 @@
 частях полученного документа, потому что `engine` не сортирует данные.
 
 ## Дочерние элементы:
- `<groupExpression>` - выражение, по которому будет производиться группировка.
+ <[groupExpression](https://github.com/PO-31/QtReports/wiki/groupExpression-tag)> - выражение, по которому будет производиться группировка.
 
- `<groupHeader>` - заголовок группы - то, что будет напечатано перед первым элементом.
+ <[groupHeader](https://github.com/PO-31/QtReports/wiki/groupHeader-tag)> - заголовок группы - то, что будет напечатано перед первым элементом.
 
- `<groupFooter>` - то, что будет напечатано после последнего элемента группы.
+ <[groupFooter](https://github.com/PO-31/QtReports/wiki/groupFooter-tag)> - то, что будет напечатано после последнего элемента группы.
