@@ -4,9 +4,9 @@
 ## Первая бригада
 Бригада разработки.
 Участники: 
-* [Тимошко Андрей](https://github.com/LancerX0);
-* [Красильников Евгений](https://github.com/MrXamster);
-* [Тусикова Ангелина](https://github.com/4liceTus).
+* [Бондаренко Сергей](https://github.com/Sergey96);
+* [Мазенкина Надежда](https://github.com/Nadine1996);
+* [Фальковский Кирилл](https://github.com/kfalkovskii).
 
 Основные задачи:
 * Разработка проекта QtReports и сопутствующих программных модулей;
@@ -16,10 +16,8 @@
 ## Вторая бригада
 Бригада документооборота.
 Участники: 
-* [Назаренко Светлана](https://github.com/svetlana20161995);
-* [Добровинская Маргарита](https://github.com/QMargo);
-* [Бочаров Антон](https://github.com/Nexus0o);
-* [Коробий Александр](https://github.com/Zilibobish).
+* [Павел Киселев](https://github.com/ParParyParu);
+* [Пархоменко Игорь](https://github.com/IgParhom).
 
 Основные задачи:
 * Запись регулярных собраний;
@@ -28,9 +26,9 @@
 
 ## Третья бригада
 Тестировщики проекта: 
-* [Бушина Виктория](https://github.com/VikkiV);
-* [Филиппов Алексей](https://github.com/iceunity);
-* [Москалева Валерия](https://github.com/ITreffI).
+* [Айтеев Максим](https://github.com/aitevv);
+* [Лыгин Иван](https://github.com/layt43);
+* [Петов Семен](https://github.com/BloodFlor).
 
 Основные задачи:
 * Прямое ручное тестирование новых программных компонент;
