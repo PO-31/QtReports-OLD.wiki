@@ -4,7 +4,7 @@
   * Первая бригада:
 [Бондаренко Сергей](https://github.com/Sergey96) (глава), [Мазенкина Надежда](https://github.com/Nadine1996), [Фальковский Кирилл](https://github.com/kfalkovskii);
   * Вторая бригада:
-[Пархоменко Игорь](https://github.com/IgParhom) (глава), [Павел Киселев](https://github.com/ParParyParu); 
+[Пархоменко Игорь](https://github.com/IgParhom) (глава), [Киселев Павел](https://github.com/ParParyParu); 
   * Третья бригада:
 [Лыгин Иван](https://github.com/layt43) (глава), [Айтеев Максим](https://github.com/aitevv), [Петов Семен](https://github.com/BloodFlor).
 
