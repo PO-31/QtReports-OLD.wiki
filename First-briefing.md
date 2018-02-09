@@ -4,9 +4,9 @@
   * Первая бригада:
 [Тимошко Андрей](https://github.com/LancerX0) (глава), [Красильников Евгений](https://github.com/MrXamster), [Тусикова       Ангелина](https://github.com/4liceTus);
   * Вторая бригада:
-[Назаренко Светлана](https://github.com/svetlana20161995) (глава), [Добровинская Маргарита](https://github.com/QMargo); 
+[Пархоменко Игорь](https://github.com/IgParhom) (глава); 
   * Третья бригада:
-[Бушина Виктория](https://github.com/VikkiV) (глава), [Филиппов Алексей](https://github.com/iceunity), [Москалева Валерия](https://github.com/ITreffI).
+[Лыгин Иван](https://github.com/layt43) (глава), [Айтеев Максим](https://github.com/aitevv), [Петов Семен](https://github.com/BloodFlor).
 
 Каждая бригада получила соответствующее задание:
   * Первая бригада:
