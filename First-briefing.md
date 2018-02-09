@@ -2,9 +2,9 @@
 
 На первом собрании обсуждались организационные моменты текущего проекта. Команда разбилась на бригады следующим образом:
   * Первая бригада:
-[Тимошко Андрей](https://github.com/LancerX0) (глава), [Красильников Евгений](https://github.com/MrXamster), [Тусикова       Ангелина](https://github.com/4liceTus);
+[Бондаренко Сергей](https://github.com/Sergey96) (глава), [Мазенкина Надежда](https://github.com/Nadine1996), [Фальковский Кирилл](https://github.com/kfalkovskii);
   * Вторая бригада:
-[Пархоменко Игорь](https://github.com/IgParhom) (глава); 
+[Пархоменко Игорь](https://github.com/IgParhom) (глава), [Павел Киселев](https://github.com/ParParyParu); 
   * Третья бригада:
 [Лыгин Иван](https://github.com/layt43) (глава), [Айтеев Максим](https://github.com/aitevv), [Петов Семен](https://github.com/BloodFlor).
 
