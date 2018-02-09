@@ -16,7 +16,7 @@
 ## Вторая бригада
 Бригада документооборота.
 Участники: 
-* [Павел Киселев](https://github.com/ParParyParu);
+* [Киселев Павел](https://github.com/ParParyParu);
 * [Пархоменко Игорь](https://github.com/IgParhom).
 
 Основные задачи:
