@@ -32,9 +32,9 @@
 
 ### Третья бригада
 Тестировщики проекта: 
--* [Бушина Виктория](https://github.com/VikkiV);
--* [Филиппов Алексей](https://github.com/iceunity);
--* [Москалева Валерия](https://github.com/ITreffI).
+* [Бушина Виктория](https://github.com/VikkiV);
+* [Филиппов Алексей](https://github.com/iceunity);
+* [Москалева Валерия](https://github.com/ITreffI).
 
 Основные задачи:
 * Прямое ручное тестирование новых программных компонент;
