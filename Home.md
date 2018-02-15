@@ -1,7 +1,65 @@
 #  Добро пожаловать на страницу.
 ## Состав команды:
 Руководитель проекта: [Федосеев Андрей Анатольевич](https://github.com/faaswdepkhab).
-## Первая бригада
+
+***
+## Первый состав
+
+### Первая бригада
+Бригада разработки.
+Участники: 
+* [Тимошко Андрей](https://github.com/LancerX0);
+* [Красильников Евгений](https://github.com/MrXamster);
+* [Тусикова Ангелина](https://github.com/4liceTus).
+
+Основные задачи:
+* Разработка проекта QtReports и сопутствующих программных модулей;
+* Исправление багов и логических ошибок ПО;
+* Документация исходного кода.
+
+### Вторая бригада
+Бригада документооборота.
+Участники: 
+* [Назаренко Светлана](https://github.com/svetlana20161995);
+* [Добровинская Маргарита](https://github.com/QMargo);
+* [Бочаров Антон](https://github.com/Nexus0o);		
+* [Коробий Александр](https://github.com/Zilibobish).
+
+Основные задачи:
+* Запись регулярных собраний;
+* Ведение Wiki-раздела проекта на сайте github.com;
+* Редакция ранней документации.
+
+### Третья бригада
+Тестировщики проекта: 
+-* [Бушина Виктория](https://github.com/VikkiV);
+-* [Филиппов Алексей](https://github.com/iceunity);
+-* [Москалева Валерия](https://github.com/ITreffI).
+
+Основные задачи:
+* Прямое ручное тестирование новых программных компонент;
+* Написание тестов покрытия кода;
+* Написание демонстрационных примеров.
+
+### Собрания команды
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (14 февраля 2016)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) (15 февраля 2016)
+* [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) (22 февраля 2016)
+* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) (28 февраля 2016)
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Fifth-briefing) (1 марта 2016)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Sixth-briefing) (14 марта 2016)
+* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Seventh-briefing) (15 марта 2016)
+* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/Eighth-briefing) (22 марта 2016)
+* [Девятое собрание](https://github.com/PO-31/QtReports/wiki/Ninth-briefing) (28 марта 2016)
+* [Десятое собрание](https://github.com/PO-31/QtReports/wiki/Tenth--briefing) (29 марта 2016)
+* [Одиннадцатое собрание](https://github.com/PO-31/QtReports/wiki/Eleventh-briefing) (5 апреля 2016)
+* [Двенадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twelfth-briefing) (11 апреля 2016)
+
+***
+
+## Второй состав
+
+### Первая бригада
 Бригада разработки.
 Участники: 
 * [Бондаренко Сергей](https://github.com/Sergey96);
@@ -13,7 +71,7 @@
 * Исправление багов и логических ошибок ПО;
 * Документация исходного кода.
 
-## Вторая бригада
+### Вторая бригада
 Бригада документооборота.
 Участники: 
 * [Киселев Павел](https://github.com/ParParyParu);
@@ -24,7 +82,7 @@
 * Ведение Wiki-раздела проекта на сайте github.com;
 * Редакция ранней документации.
 
-## Третья бригада
+### Третья бригада
 Тестировщики проекта: 
 * [Айтеев Максим](https://github.com/aitevv);
 * [Лыгин Иван](https://github.com/layt43);
@@ -35,19 +93,8 @@
 * Написание тестов покрытия кода;
 * Написание демонстрационных примеров.
 
-## Собрания команды
-* [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (09 февраля 2017)
-* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) ()
-* [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) ()
-* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) ()
-* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Fifth-briefing) ()
-* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Sixth-briefing) ()
-* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Seventh-briefing) ()
-* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/Eighth-briefing) ()
-* [Девятое собрание](https://github.com/PO-31/QtReports/wiki/Ninth-briefing) ()
-* [Десятое собрание](https://github.com/PO-31/QtReports/wiki/Tenth--briefing) ()
-* [Одиннадцатое собрание](https://github.com/PO-31/QtReports/wiki/Eleventh-briefing) ()
-* [Двенадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twelfth-briefing) ()
+### Собрания команды
+* [Первое собрание]() (09 февраля 2017)
 
 ***
 
