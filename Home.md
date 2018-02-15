@@ -42,7 +42,7 @@
 * Написание демонстрационных примеров.
 
 ### Собрания команды
-* [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (14 февраля 2016)
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (9 февраля 2016)
 * [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) (15 февраля 2016)
 * [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) (22 февраля 2016)
 * [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) (28 февраля 2016)
