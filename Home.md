@@ -85,7 +85,7 @@
 ### Третья бригада
 Тестировщики проекта: 
 * [Айтеев Максим](https://github.com/aitevv);
-* [Гибадулин Владимир](https://github.com/vovagib)
+* [Гибадулин Владимир](https://github.com/vovagib);
 * [Лыгин Иван](https://github.com/layt43);
 * [Петов Семен](https://github.com/BloodFlor).
 
