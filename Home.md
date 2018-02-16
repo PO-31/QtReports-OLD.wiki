@@ -86,6 +86,7 @@
 Тестировщики проекта: 
 * [Айтеев Максим](https://github.com/aitevv);
 * [Гибадулин Владимир](https://github.com/vovagib);
+* [Калужских Григорий](https://github.com/feinth);
 * [Лыгин Иван](https://github.com/layt43);
 * [Петов Семен](https://github.com/BloodFlor).
 
