@@ -6,7 +6,7 @@
   * Вторая бригада:
 [Пархоменко Игорь](https://github.com/IgParhom) (глава), [Киселев Павел](https://github.com/ParParyParu); 
   * Третья бригада:
-[Гибадулин Владимир](https://github.com/vovagib)(глава), [Айтеев Максим](https://github.com/aitevv), [Лыгин Иван](https://github.com/layt43), [Петов Семен](https://github.com/BloodFlor).
+[Гибадулин Владимир](https://github.com/vovagib)(глава), [Айтеев Максим](https://github.com/aitevv), [Калужских Григорий](https://github.com/feinth), [Лыгин Иван](https://github.com/layt43), [Петов Семен](https://github.com/BloodFlor).
 
 Каждая бригада получила соответствующее задание:
   * Первая бригада:
