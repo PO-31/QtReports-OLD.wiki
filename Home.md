@@ -95,7 +95,10 @@
 * Написание демонстрационных примеров.
 
 ### Собрания команды
-* [Первое собрание](https://github.com/PO-31/QtReports/wiki/Thirteenth-briefing) (09 февраля 2017)
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/Thirteenth-briefing) (09 февраля 2018)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Fourteenth-briefing) (12 февраля 2018)
+* [Третье собрание](https://github.com/PO-31/QtReports/wiki/Fifteenth-briefing) (16 февраля 2018)
+
 
 ***
 
