@@ -103,7 +103,7 @@
 
 ***
 
-![Диаграмма классов]()
+![Диаграмма классов](https://github.com/PO-31/QtReports/blob/docs/img/ClassDiagram_v1.0.jpg)
 
 ***
 
