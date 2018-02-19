@@ -103,6 +103,10 @@
 
 ***
 
+![Диаграмма классов](QtReports/img/ClassDiagram_v1.0.jpg)
+
+***
+
 ## Описание тегов для генерации отчетов.
 
 * [Теги](https://github.com/PO-31/QtReports/wiki/Tags)
