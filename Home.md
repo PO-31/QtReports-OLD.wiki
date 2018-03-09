@@ -100,7 +100,10 @@
 * [Второе собрание](https://github.com/PO-31/QtReports/wiki/Fourteenth-briefing) (12 февраля 2018)
 * [Третье собрание](https://github.com/PO-31/QtReports/wiki/Fifteenth-briefing) (16 февраля 2018)
 * [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Sixteenth-briefing) (19 февраля 2018)
-
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Seventeen-briefing) (26 февраля 2018)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Eighteen-briefing) (2 марта 2018)
+* [Седьмое собрание]() (5 марта 2018)
+* [Восьмое собрание]() (9 марта 2018)
 
 ***
 
@@ -116,6 +119,5 @@
 
 ## Дополнительная информация
 * [Используемые инструменты](https://github.com/PO-31/QtReports/wiki/Instruments)
-* [Code Style]()
 * [Документы](https://github.com/PO-31/QtReports/tree/master/doc)
 * [Сборка под QT и Visual Studio](https://github.com/PO-31/QtReports/wiki/Assembling-under-the-QT-and-Visual-Studio)
