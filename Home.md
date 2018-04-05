@@ -100,10 +100,17 @@
 * [Второе собрание](https://github.com/PO-31/QtReports/wiki/Fourteenth-briefing) (12 февраля 2018)
 * [Третье собрание](https://github.com/PO-31/QtReports/wiki/Fifteenth-briefing) (16 февраля 2018)
 * [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Sixteenth-briefing) (19 февраля 2018)
-* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Seventeen-briefing) (26 февраля 2018)
-* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Eighteen-briefing) (2 марта 2018)
-* [Седьмое собрание]() (5 марта 2018)
-* [Восьмое собрание]() (9 марта 2018)
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Seventeenth-briefing) (26 февраля 2018)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Eighteenth-briefing) (2 марта 2018)
+* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Nineteenth-briefing) (5 марта 2018)
+* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/Twentieth-briefing) (9 марта 2018)
+* [Девятое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-first-briefing) (12 марта 2018)
+* [Десятое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-second-briefing) (16 марта 2018)
+* [Одиннадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-third-briefing) (19 марта 2018)
+* [Двенадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-fourth-briefing) (23 марта 2018)
+* [Тринадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-fifth-briefing) (26 марта 2018)
+* [Четырнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-sixth-briefing) (30 марта 2018)
+* [Пятнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-seventh-briefing) (2 апреля 2018)
 
 ***
 
