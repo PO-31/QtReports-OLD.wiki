@@ -14,9 +14,14 @@
 
 `</staticText>`
 
+## Связанные теги
 
-## Дочерние элементы
+### Родительский элемент
 
-* <[reportElement/](https://github.com/PO-31/QtReports/wiki/ReportElement-tag)>
-* <[textElement/](https://github.com/PO-31/QtReports/wiki/textElement-tag)>
-* <[text](https://github.com/PO-31/QtReports/wiki/text-tag)><[/text](https://github.com/PO-31/QtReports/wiki/text-tag)>
+<[Band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
+
+### Дочерние элементы
+
+<[reportElement/](https://github.com/PO-31/QtReports/wiki/ReportElement-tag)>
+<[textElement/](https://github.com/PO-31/QtReports/wiki/textElement-tag)>
+<[text](https://github.com/PO-31/QtReports/wiki/text-tag)><[/text](https://github.com/PO-31/QtReports/wiki/text-tag)>
