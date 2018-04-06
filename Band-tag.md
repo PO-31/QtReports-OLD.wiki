@@ -40,7 +40,9 @@
 
   `</detail>`
 
-## Дочерние элементы:
+## Связанные теги
+
+### Дочерние элементы:
 
 <[staticText](https://github.com/PO-31/QtReports/wiki/StaticText-tag)>
 
