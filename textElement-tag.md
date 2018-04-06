@@ -1,5 +1,13 @@
-Атрибуты `<textElement>` 
+# TextElement
 
-- `textAlignment` - выравнивание текста `(Left|Center|Right|Justified)` - необязателен
+Тэг `textElement`
 
-- `textVAlignment` - вертикальное выравнивание текста `(Top|Middle|Bottom)` - необязателен
+## Атрибуты
+
+ ### Необязательные 
+
+- `textAlignment` - выравнивание текста (значения: Left,Center,Right,Justified)
+
+- `textVAlignment` - вертикальное выравнивание текста (значения: Top,Middle,Bottom)
+
+## Пример использования
