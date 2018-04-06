@@ -12,17 +12,17 @@
 
 ### Необязательные
 
-- `IsDefault` - этот стиль будет использоваться по умолчанию `(true|false)` По умолчанию false
+- `IsDefault` - этот стиль будет использоваться по умолчанию (значения: true,false; по умолчанию - false)
 
 - `FontSize` - размер шрифта
 
-- `Forecolor` - цвет шрифта `(black|blue|gray|green|red|yellow|while)`
+- `Forecolor` - цвет шрифта (значения: black,blue,gray,green,red,yellow,while)
 
 - `FontName` - название шрифта
 
-- `IsBold` - определяет, будет ли текст "жирным" `(true|false)`
+- `IsBold` - определяет, будет ли текст "жирным" (значения: true,false)
 
-- `IsItalic` - определяет, будет ли текст "курсивом"`(true|false)`
+- `IsItalic` - определяет, будет ли текст "курсивом" (значения: true,false)
 
 ## Пример использования
 
