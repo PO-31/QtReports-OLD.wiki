@@ -1,16 +1,36 @@
+# TextField
+
 `<textField>` - в отличие от статических текстовых <staticText> элементов, которые не изменяют содержание их текста, 
 текстовые поля имеют ассоциированное выражение, которое вычисляется с каждой итерацией в источнике данных, чтобы 
 получить текстовое содержимое, которое будет отображаться.
 
-Дочерние теги:
+## Атрибуты
 
-* [reportElement](https://github.com/PO-31/QtReports/wiki/ReportElement-tag)
-* [textElement](https://github.com/PO-31/QtReports/wiki/textElement-tag)
-* [textFieldExpression](https://github.com/PO-31/QtReports/wiki/Text-Field-Expression-tag)
+ ### Необязательные
 
-Атрибуты(необязательные):
+ - `pattern` -
+ - `isBlankWhenNull` -  (значения: true,false)
+ - `isStretchWithOverflow` (значения: true,false; по умолчанию - false)
+ - `evaluationTime` (значения: Now,Report,Page,Column,Group,Band,Auto; по умолчанию - Auto
 
-* pattern
-* isBlankWhenNull (true|false)
-* isStretchWithOverflow (true|false) default: false
-* evaluationTime (Now|Report|Page|Column|Group|Band|Auto) default: Auto
+## Пример использования
+
+     <textField>
+
+        <reportElement x="220" y="20" width="100" height="200" />
+
+        <textFieldExpression class="QString">
+
+          <![CDATA[$P{title}]]>
+
+        </textFieldExpression>
+
+      </textField>
+
+## Дочерние элементы:
+
+<[reportElement](https://github.com/PO-31/QtReports/wiki/ReportElement-tag)>
+
+<[textElement](https://github.com/PO-31/QtReports/wiki/textElement-tag)>
+
+<[textFieldExpression](https://github.com/PO-31/QtReports/wiki/Text-Field-Expression-tag)>
