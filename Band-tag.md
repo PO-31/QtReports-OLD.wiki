@@ -43,4 +43,5 @@
 ## Дочерние элементы:
 
 <[staticText](https://github.com/PO-31/QtReports/wiki/StaticText-tag)>
+
 <[textField](https://github.com/PO-31/QtReports/wiki/textField-tag)>
