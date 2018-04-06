@@ -36,7 +36,7 @@
 
 ### Родительский элемент
 
-<[Report](https://github.com/PO-31/QtReports/wiki/Report-tag/_edit)>
+<[Report](https://github.com/PO-31/QtReports/wiki/Report-tag)>
 
 ### Дочерние элементы
 
