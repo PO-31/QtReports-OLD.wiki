@@ -27,7 +27,13 @@
 
       </textField>
 
-## Дочерние элементы:
+## Связанные теги
+
+### Родительский элемент
+
+<[Band](https://github.com/PO-31/QtReports/wiki/Band-tag)>
+
+### Дочерние элементы:
 
 <[reportElement](https://github.com/PO-31/QtReports/wiki/ReportElement-tag)>
 
