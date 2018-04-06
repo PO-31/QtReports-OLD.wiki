@@ -42,18 +42,18 @@
 * Написание демонстрационных примеров.
 
 ### Собрания команды
-* [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (9 февраля 2016)
-* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) (15 февраля 2016)
-* [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) (22 февраля 2016)
-* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) (28 февраля 2016)
-* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Fifth-briefing) (1 марта 2016)
-* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Sixth-briefing) (14 марта 2016)
-* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Seventh-briefing) (15 марта 2016)
-* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/Eighth-briefing) (22 марта 2016)
-* [Девятое собрание](https://github.com/PO-31/QtReports/wiki/Ninth-briefing) (28 марта 2016)
-* [Десятое собрание](https://github.com/PO-31/QtReports/wiki/Tenth--briefing) (29 марта 2016)
-* [Одиннадцатое собрание](https://github.com/PO-31/QtReports/wiki/Eleventh-briefing) (5 апреля 2016)
-* [Двенадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twelfth-briefing) (11 апреля 2016)
+* [Первое собрание](https://github.com/PO-31/QtReports/wiki/First-briefing) (9 февраля 2017)
+* [Второе собрание](https://github.com/PO-31/QtReports/wiki/Second-briefing) (15 февраля 2017)
+* [Третье собрание](https://github.com/PO-31/QtReports/wiki/Third-briefing) (22 февраля 2017)
+* [Четвертое собрание](https://github.com/PO-31/QtReports/wiki/Fourth-briefing) (28 февраля 2017)
+* [Пятое собрание](https://github.com/PO-31/QtReports/wiki/Fifth-briefing) (1 марта 2017)
+* [Шестое собрание](https://github.com/PO-31/QtReports/wiki/Sixth-briefing) (14 марта 2017)
+* [Седьмое собрание](https://github.com/PO-31/QtReports/wiki/Seventh-briefing) (15 марта 2017)
+* [Восьмое собрание](https://github.com/PO-31/QtReports/wiki/Eighth-briefing) (22 марта 2017)
+* [Девятое собрание](https://github.com/PO-31/QtReports/wiki/Ninth-briefing) (28 марта 2017)
+* [Десятое собрание](https://github.com/PO-31/QtReports/wiki/Tenth--briefing) (29 марта 2017)
+* [Одиннадцатое собрание](https://github.com/PO-31/QtReports/wiki/Eleventh-briefing) (5 апреля 2017)
+* [Двенадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twelfth-briefing) (11 апреля 2017)
 
 ***
 
