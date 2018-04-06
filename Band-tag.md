@@ -7,12 +7,12 @@
  ### Необязательные
 
  - height - высота блока (default = 0).
- - isSplitAllow - устаревший, заменяется splitType. Это флаг, указывающий на то разрешено ли блоку рызрываться при расширение (значения: true, false).
+ - isSplitAllow - устаревший, заменяется splitType. Это флаг, указывающий на то разрешено ли блоку разрываться при расширение (значения: true, false).
  - splitType - задает поведение разрыва блока (значения: stretch, prevent, immediate).
 
 ## Пример использования
 
-`<detail>`
+`<detail>
     <band height="400">
       <staticText>
         <reportElement x="380" y="0" width="200" height="20" />
@@ -25,7 +25,7 @@
         </textFieldExpression>
       </textField>
     </band>
-  `</detail>`
+  </detail>`
 
 ## Дочерние элементы:
 
