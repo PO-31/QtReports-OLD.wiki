@@ -11,7 +11,7 @@
  - `pattern` -
  - `isBlankWhenNull` -  (значения: true,false)
  - `isStretchWithOverflow` (значения: true,false; по умолчанию - false)
- - `evaluationTime` (значения: Now,Report,Page,Column,Group,Band,Auto; по умолчанию - Auto
+ - `evaluationTime` (значения: Now,Report,Page,Column,Group,Band,Auto; по умолчанию - Auto)
 
 ## Пример использования
 
