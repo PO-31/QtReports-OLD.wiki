@@ -88,10 +88,7 @@ Image expression вводится с помощью элемента `<imageExpr
 
 # Пример
 
-`<image scaleImage="Clip" onErrorType="Icon" isLazy="true">`
-
-`<reportElement x="0" y="0" width="150" height="40" />`
-
-`<imageExpression class="java.lang.String"><![CDATA["http://.....//image.png"]]></imageExpression>`
-
-`</image>`
+      <image>
+        <reportElement x="170" y="0" width="425" height="200" />
+        <imageExpression class="QString"><![CDATA[$F{image}]]></imageExpression>
+      </image>
