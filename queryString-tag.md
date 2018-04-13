@@ -20,11 +20,11 @@
 
 `<queryString>`
 
-<!CDATA[
+`<!CDATA[`
 
-SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
+`SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry`
 
-]]>
+`]]>`
 
 `</queryString>`
 
@@ -38,11 +38,11 @@ SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
 
 `<queryString>`
 
-<![CDATA[
+`<![CDATA[`
 
-SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
+`SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}`
 
-]]>
+`]]>`
 
 `</queryString>`
 
@@ -58,10 +58,10 @@ SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
 
 `<queryString>`
 
-<![CDATA[
+`<![CDATA[`
 
-SELECT *FROM Order WHERE $X{IN, ShipCountry, CountryList}
+`SELECT *FROM Order WHERE $X{IN, ShipCountry, CountryList}`
 
-]]>
+`]]>`
 
 `</queryString>`
