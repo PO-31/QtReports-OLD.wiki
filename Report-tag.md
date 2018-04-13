@@ -30,4 +30,8 @@
 
 <[Title](https://github.com/PO-31/QtReports/wiki/Title-tag)>
 
-<[Detail](https://github.com/PO-31/QtReports/wiki/Detail-tag)>.
+<[Detail](https://github.com/PO-31/QtReports/wiki/Detail-tag)>
+
+<[QueryString](https://github.com/PO-31/QtReports/wiki/queryString-tag)>
+
+<[Field](https://github.com/PO-31/QtReports/wiki/field-tag)>
