@@ -74,7 +74,6 @@
 ### Вторая бригада
 Бригада документооборота.
 Участники: 
-* [Киселев Павел](https://github.com/ParParyParu);
 * [Лыгин Иван](https://github.com/layt43);
 * [Айтеев Максим](https://github.com/aitevv);
 * [Пархоменко Игорь](https://github.com/IgParhom).
