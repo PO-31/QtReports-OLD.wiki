@@ -14,11 +14,11 @@
 
 ### Первый способ
 
- `$P{paramName} Syntax`
+ `$P{paramName}`
 
 Эти параметры используются как обычные параметры, используя следующий синтаксис:
 
-<queryString>
+`<queryString>
 
 <!CDATA[
 
@@ -26,17 +26,17 @@ SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
 
 ]]>
 
-</queryString>
+</queryString>`
 
 ### Второй способ
 
- `$P!{paramName} Syntax`
+ `$P!{paramName}`
 
 Иногда бывает полезно использовать параметры для динамического изменения части SQL-запроса 
 или для передачи всего SQL-запроса в качестве параметра для отчета наполнения процедур. В таких
 случаях синтаксис немного отличается, как показано в примере:
 
-<queryString>
+`<queryString>
 
 <![CDATA[
 
@@ -44,11 +44,11 @@ SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
 
 ]]>
 
-</queryString>
+</queryString>`
 
 ### Третий способ
 
- `$X{functionName, param1, param2, ...} Syntax`
+ `$X{functionName, param1, param2, ...}`
 
 Есть случаи, когда часть запроса должна быть динамически построена, исходя из значения параметра
 отчета, с частью запроса, содержащего текст запроса и связывания параметров. Такие сложные элементы запроса вводятся в запрос с использованием синтаксиса $ X{}.
@@ -56,7 +56,7 @@ SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
 Например, если отчет получается в качестве параметра список стран и должен фильтровать заказы, основанные
 на этом списке, стоит написать запрос следующего вида:
 
-<queryString>
+`<queryString>
 
 <![CDATA[
 
@@ -64,4 +64,4 @@ SELECT *FROM Order WHERE $X{IN, ShipCountry, CountryList}
 
 ]]>
 
-</queryString>
+</queryString>`
