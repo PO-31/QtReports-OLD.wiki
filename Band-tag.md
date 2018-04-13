@@ -47,3 +47,5 @@
 <[staticText](https://github.com/PO-31/QtReports/wiki/StaticText-tag)>
 
 <[textField](https://github.com/PO-31/QtReports/wiki/textField-tag)>
+
+<[GraficElement](https://github.com/PO-31/QtReports/wiki/Graphic-Elements-tag)>
