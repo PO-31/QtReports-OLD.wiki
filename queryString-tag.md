@@ -18,7 +18,7 @@
 
 Эти параметры используются как обычные параметры, используя следующий синтаксис:
 
-`<queryString>
+`<queryString>`
 
 <!CDATA[
 
@@ -26,7 +26,7 @@ SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
 
 ]]>
 
-</queryString>`
+`</queryString>`
 
 ### Второй способ
 
@@ -36,7 +36,7 @@ SELECT *FROM Orders WHERE orderID <= $P{MaxOrderID} ORDER BY ShipCountry
 или для передачи всего SQL-запроса в качестве параметра для отчета наполнения процедур. В таких
 случаях синтаксис немного отличается, как показано в примере:
 
-`<queryString>
+`<queryString>`
 
 <![CDATA[
 
@@ -44,7 +44,7 @@ SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
 
 ]]>
 
-</queryString>`
+`</queryString>`
 
 ### Третий способ
 
@@ -56,7 +56,7 @@ SELECT *FROM $P!{MyTable} ORDER BY $P!{OrderByClause}
 Например, если отчет получается в качестве параметра список стран и должен фильтровать заказы, основанные
 на этом списке, стоит написать запрос следующего вида:
 
-`<queryString>
+`<queryString>`
 
 <![CDATA[
 
@@ -64,4 +64,4 @@ SELECT *FROM Order WHERE $X{IN, ShipCountry, CountryList}
 
 ]]>
 
-</queryString>`
+`</queryString>`
