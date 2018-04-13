@@ -75,6 +75,8 @@
 Бригада документооборота.
 Участники: 
 * [Киселев Павел](https://github.com/ParParyParu);
+* [Лыгин Иван](https://github.com/layt43);
+* [Айтеев Максим](https://github.com/aitevv);
 * [Пархоменко Игорь](https://github.com/IgParhom).
 
 Основные задачи:
@@ -84,10 +86,8 @@
 
 ### Третья бригада
 Тестировщики проекта: 
-* [Айтеев Максим](https://github.com/aitevv);
 * [Гибадулин Владимир](https://github.com/vovagib);
 * [Калужских Григорий](https://github.com/feinth);
-* [Лыгин Иван](https://github.com/layt43);
 * [Петов Семен](https://github.com/BloodFlor).
 
 Основные задачи:
