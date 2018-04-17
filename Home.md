@@ -110,6 +110,7 @@
 * [Четырнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-sixth-briefing) (30 марта 2018)
 * [Пятнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-seventh-briefing) (2 апреля 2018)
 * [Шестнадцатое собрание](https://github.com/PO-31/QtReports/wiki/twenty-eighth-briefing) (6 апреля 2018)
+* [Семнадцатое собрание](https://github.com/PO-31/QtReports/wiki/Twenty-ninth-briefing) (13 апреля 2018)
 
 ***
 
